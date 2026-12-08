@@ -26,7 +26,7 @@ class CloudSet(Dataset):
         return torch.from_numpy(x.astype('float32')),torch.from_numpy(gt.astype('float32'))
 
 def main():
-    root=ROOT/'数据集'; files=sorted(root.glob('*.pt'))
+    root=ROOT/'data/pt_clouds'; files=sorted(root.glob('*.pt'))
     # Balanced sample over the eight named geometry configurations.
     groups={}
     for p in files:
