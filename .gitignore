@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Licensed raw meshes, point clouds, model checkpoints, and manuscript drafts
+*.ply
+*.obj
+*.stl
+*.pt
+*.pth
+*.ckpt
+*.docx
+*.pdf
+Training_data/
+Testset_track_A/
+data/

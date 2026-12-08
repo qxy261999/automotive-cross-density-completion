@@ -1,0 +1,21 @@
+{
+  "validation_mean_cd_by_input_count": {
+    "256": {
+      "pointnet": 0.117709839468201,
+      "geotransformer": 0.07250720466176669
+    },
+    "512": {
+      "pointnet": 0.058663819814721754,
+      "geotransformer": 0.0658529748270909
+    },
+    "1024": {
+      "pointnet": 0.05046597171574831,
+      "geotransformer": 0.05046597171574831
+    }
+  },
+  "selected_rule": {
+    "256": "geotransformer",
+    "512": "pointnet",
+    "1024": "pointnet"
+  }
+}

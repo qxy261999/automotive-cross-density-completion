@@ -1,0 +1,4 @@
+seed,n_groups,train,val,test,train_groups,val_groups,test_groups,cross_split_near_duplicate_pairs
+17,470,400,50,50,374,48,48,0
+23,470,400,50,50,376,46,48,0
+41,470,400,50,50,373,49,48,0

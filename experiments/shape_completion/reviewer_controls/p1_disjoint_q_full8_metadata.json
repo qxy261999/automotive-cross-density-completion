@@ -1,0 +1,19 @@
+{
+  "script": "run_disjoint_q_full8_audit.py",
+  "seeds": [
+    17,
+    23,
+    41
+  ],
+  "disjoint_seed_offset_1024": 99991,
+  "disjoint_seed_offset_2048": 199999,
+  "fscore_zero_denom_convention": "explicit_zero_per_Eq16",
+  "output_csv": "experiments/shape_completion/reviewer_controls/p1_disjoint_q_full8_fscore.csv",
+  "output_csv_rows": 168,
+  "output_csv_sha256": "bd50a453b9c9cc9170736a6df33e2b2215fd6ad1152067230b858993b17119de",
+  "python_version": "3.12.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "torch_version": "2.6.0",
+  "numpy_version": "1.26.4",
+  "trimesh_version": "5.1.1"
+}

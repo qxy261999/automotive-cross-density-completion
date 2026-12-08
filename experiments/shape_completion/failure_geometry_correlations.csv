@@ -1,0 +1,4 @@
+descriptor,spearman_rho,p_value_uncorrected,n_meshes
+aspect_ratio,-0.6486621858812449,3.404253151238653e-18,141
+normalized_surface_area,0.8543430797551265,2.4412423510295766e-41,141
+surface_to_bbox_ratio,0.117633460336487,0.16476761788862274,141
