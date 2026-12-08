@@ -3,7 +3,7 @@
 Official code and summary numerical tables for the manuscript:
 
 > **Cross-density completion of automotive surface point clouds: slot-supervision thresholds, anchored residual decoding, and cardinality-conditioned routing**  
-> Sha Li¹, Lijun Xiang², Songting Han³, Jianhao Tong¹, Xiaoyu Qi¹\*  
+> Sha Li¹, Lijun Xiang², Songting Han³, Jianhao Tong¹, Tao Li¹\*  
 > ¹ Shanghai Dianji University, Shanghai, China  
 > ² Chongqing Polytechnic University of Electronic Technology, Chongqing, China  
 > ³ Dalian University of Technology, Dalian, China  
